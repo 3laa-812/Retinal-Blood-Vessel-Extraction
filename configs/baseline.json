@@ -1,0 +1,26 @@
+{
+  "illumination_method": "none",
+  "illumination_params": {},
+  "contrast_method": "clahe",
+  "contrast_params": {
+    "clip_limit": 2.0,
+    "tile_grid_size": [8, 8]
+  },
+  "denoise_method": "none",
+  "denoise_params": {},
+  "enhancement_method": "frangi",
+  "enhancement_params": {
+    "sigmas": [1.0, 2.0, 3.0],
+    "alpha": 0.5,
+    "beta": 0.5,
+    "black_ridges": true
+  },
+  "segmentation_method": "otsu",
+  "segmentation_params": {},
+  "postprocess_params": {
+    "min_size": 30,
+    "closing_radius": 0,
+    "opening_radius": 0
+  },
+  "apply_fov_mask": true
+}

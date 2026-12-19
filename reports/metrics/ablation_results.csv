@@ -1,0 +1,12 @@
+experiment_id,dataset,n_images,f1_mean,f1_std,sensitivity_mean,specificity_mean,precision_mean,accuracy_mean,roc_auc_mean,runtime_ms_mean
+E-BASE-FRANGI,synthetic_benchmark,5,0.6458,0.0333,0.4792,0.9998,0.993,0.9684,0.9679,593.72
+E-ILLUM-GSUB,synthetic_benchmark,5,0.6215,0.0262,0.4519,0.9999,0.9969,0.9669,0.9662,669.61
+E-ILLUM-MORPH,synthetic_benchmark,5,0.658,0.0251,0.4918,0.9999,0.9956,0.9692,0.9614,617.35
+E-DENOISE-MED,synthetic_benchmark,5,0.704,0.03,0.5454,0.9998,0.995,0.9724,0.9837,648.48
+E-DENOISE-GAUSS,synthetic_benchmark,5,0.7451,0.0174,0.5997,0.9994,0.9845,0.9753,0.9851,612.94
+E-ENH-MATCHED,synthetic_benchmark,5,0.8794,0.01,0.8887,0.9915,0.8707,0.9853,0.9955,75.73
+E-ENH-MORPH,synthetic_benchmark,5,0.9512,0.0042,0.9454,0.9973,0.9572,0.9942,0.9964,23.3
+E-SEG-ADAPTIVE,synthetic_benchmark,5,0.7283,0.0158,0.5786,0.9994,0.9831,0.974,0.9679,613.15
+E-SEG-DOUBLE,synthetic_benchmark,5,0.7829,0.0239,0.6573,0.9987,0.9694,0.9781,0.9679,609.29
+E-POST-CLEAN,synthetic_benchmark,5,0.6424,0.0372,0.4768,0.9996,0.9881,0.9681,0.9679,593.82
+S2-NAIVE-NO-FOV,synthetic_benchmark,5,0.6458,0.0333,0.4792,0.9999,0.993,0.9806,,0.0
